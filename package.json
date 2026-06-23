@@ -1,6 +1,6 @@
 {
   "name": "tek-ms-error",
-  "private": true,
+  "private": false,
   "version": "v1.0.0",
   "type": "module",
   "files": [
